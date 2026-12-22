@@ -1,0 +1,9 @@
+AI TEAM — PUBLIC GITHUB READ ACCESS TEST 001
+Assigned model: DeepSeek
+Purpose: Verify that the assigned model can open and read this exact public GitHub file.
+Verification token: DS-READ-001-R7K4-NP2C
+Repository: detask
+File: ACCESS-TEST-001.txt
+Required action: Reply with the verification token exactly as written, the repository name, and the file path.
+Do not guess the token. Do not ask another model for it. Do not modify this file.
+This test checks READ access only; it does not test GitHub write permissions.
